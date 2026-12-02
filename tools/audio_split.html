@@ -285,6 +285,9 @@
   function mappedName(raw) {
     const voiceIdPattern = /^[a-z][a-z0-9]*_\d+$/i;
     if (voiceIdPattern.test(raw)) return raw.toLowerCase();
+    // 새 가족 등 행 ID(EP1#8, SP3#12, BS1#4)는 대응표 없이 그대로 파일 이름으로(EP1_8, 대소문자 유지 — 게임이 voice/EP1_8.* 를 찾음)
+    const rowId = raw.match(/^([A-Za-z][A-Za-z0-9]*)#(\d+)$/);
+    if (rowId) return `${rowId[1]}_${rowId[2]}`;
     const normalized = raw.replace(/^(.*\.ks)_(\d+)$/, '$1#$2');
     const mapped = (window.PROJECT_H_VOICES || {})[normalized];
     return mapped && voiceIdPattern.test(mapped) ? mapped.toLowerCase() : '';
