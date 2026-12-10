@@ -11,7 +11,6 @@
 | `suikoden1` | 환상수호전 1 HD 리마스터 한국어 더빙 (기본 작품) | 이 저장소 `works/suikoden1` | [works/suikoden1/README.md](works/suikoden1/README.md) |
 | `seohee` | 서희의 유혹 | 이 저장소 `works/seohee` | [works/seohee/README.md](works/seohee/README.md) |
 | `jokei3` | 여계가족 3 (女系家族Ⅲ, 일본어 → 한국어 번역만 — Claude 담당. 104씬 19,397줄, 시험 번역 10줄. 창 메뉴·타이틀 버튼 한글화, 한글 매핑 글꼴로 게임 속 한글 표시 확인) | 이 저장소 `works/jokei3` | [works/jokei3/README.md](works/jokei3/README.md) |
-| `suiren` | 스이렌과 시온 (水蓮と紫苑, 일본어 → 한국어 — GPT 담당, 2026-11-25 원문 연결 114씬 11,666줄) | 이 저장소 `works/suiren` | [works/suiren/README.md](works/suiren/README.md) |
 | `eldor` | 엘도르 연대기 (직접 만드는 게임 — 게임 소개 페이지·md 대본 원고 읽기) | 별도 저장소 [game_eldor](https://github.com/enorangekid/game_eldor) → `works/eldor`에 클론 (기획서·스크립트는 그 안의 `docs/`), 이미지 `C:\Games\EldorChronicles\novelai` | 그 저장소의 README |
 | `newfamily` | 새 가족이 너무 잘해준다 (직접 쓰는 창작 대본) | 별도 저장소 [game_newfamily](https://github.com/enorangekid/game_newfamily) → `works/newfamily`에 클론 | 그 저장소의 README |
 
