@@ -16,7 +16,7 @@ window.PROJECT_H_INDEX=Object.assign({
   "sceneCount": 148,
   "voiceCheckedCount": 0,
   "recordingScriptCount": 0,
-  "builtAt": "2026-12-11T14:04:12.754Z",
+  "builtAt": "2026-12-11T14:05:22.106Z",
   "koreanCount": 6403
  },
  "speakers": [
@@ -651,7 +651,7 @@ window.PROJECT_H_INDEX=Object.assign({
   {"id":"425_akina_ep","type":"개별 루트","detail":"425_akina_ep","route":"서진","phases":[{"id":"425_akina_ep-P1","name":"전체","detail":"","count":80}],"count":80,"stats":{"korean":80,"voice":0,"script":0,"review":0},"idKeys":["425_akina_ep"],"changes":{"entries":80,"rows":80,"last":"2026-12-11T14:00:22.019Z"}},
   {"id":"426_akina_h01","type":"H씬","detail":"426_akina_h01","route":"서진","phases":[{"id":"426_akina_h01-P1","name":"전체","detail":"","count":355}],"count":355,"stats":{"korean":355,"voice":0,"script":0,"review":0},"idKeys":["426_akina_h01"],"changes":{"entries":355,"rows":355,"last":"2026-12-11T14:02:21.166Z"}},
   {"id":"427_akina_h02","type":"H씬","detail":"427_akina_h02","route":"서진","phases":[{"id":"427_akina_h02-P1","name":"전체","detail":"","count":328}],"count":328,"stats":{"korean":328,"voice":0,"script":0,"review":0},"idKeys":["427_akina_h02"],"changes":{"entries":328,"rows":328,"last":"2026-12-11T14:04:12.194Z"}},
-  {"id":"428_akina_h03","type":"H씬","detail":"428_akina_h03","route":"서진","phases":[{"id":"428_akina_h03-P1","name":"전체","detail":"","count":170}],"count":170,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["428_akina_h03"]},
+  {"id":"428_akina_h03","type":"H씬","detail":"428_akina_h03","route":"서진","phases":[{"id":"428_akina_h03-P1","name":"전체","detail":"","count":170}],"count":170,"stats":{"korean":170,"voice":0,"script":0,"review":0},"idKeys":["428_akina_h03"],"changes":{"entries":170,"rows":170,"last":"2026-12-11T14:05:21.591Z"}},
   {"id":"429_akina_h04","type":"H씬","detail":"429_akina_h04","route":"서진","phases":[{"id":"429_akina_h04-P1","name":"전체","detail":"","count":290}],"count":290,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["429_akina_h04"]},
   {"id":"430_akina_h05","type":"H씬","detail":"430_akina_h05","route":"서진","phases":[{"id":"430_akina_h05-P1","name":"전체","detail":"","count":320}],"count":320,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["430_akina_h05"]},
   {"id":"431_akina_h06","type":"H씬","detail":"431_akina_h06","route":"서진","phases":[{"id":"431_akina_h06-P1","name":"전체","detail":"","count":132}],"count":132,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["431_akina_h06"]},
