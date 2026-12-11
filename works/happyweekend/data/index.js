@@ -16,7 +16,7 @@ window.PROJECT_H_INDEX=Object.assign({
   "sceneCount": 148,
   "voiceCheckedCount": 0,
   "recordingScriptCount": 0,
-  "builtAt": "2026-12-11T14:14:17.779Z",
+  "builtAt": "2026-12-11T14:14:55.623Z",
   "koreanCount": 6403
  },
  "speakers": [
@@ -662,7 +662,7 @@ window.PROJECT_H_INDEX=Object.assign({
   {"id":"521_sub_town_02","type":"외전","detail":"521_sub_town_02","phases":[{"id":"521_sub_town_02-P1","name":"전체","detail":"","count":133}],"count":133,"stats":{"korean":133,"voice":0,"script":0,"review":0},"idKeys":["521_sub_town_02"],"changes":{"entries":133,"rows":133,"last":"2026-12-11T14:12:58.950Z"}},
   {"id":"523_sub_town_04","type":"외전","detail":"523_sub_town_04","phases":[{"id":"523_sub_town_04-P1","name":"전체","detail":"","count":105}],"count":105,"stats":{"korean":105,"voice":0,"script":0,"review":0},"idKeys":["523_sub_town_04"],"changes":{"entries":105,"rows":105,"last":"2026-12-11T14:13:38.221Z"}},
   {"id":"525_sub_town_06","type":"외전","detail":"525_sub_town_06","phases":[{"id":"525_sub_town_06-P1","name":"전체","detail":"","count":120}],"count":120,"stats":{"korean":120,"voice":0,"script":0,"review":0},"idKeys":["525_sub_town_06"],"changes":{"entries":120,"rows":120,"last":"2026-12-11T14:14:17.265Z"}},
-  {"id":"530_sub_college_01","type":"외전","detail":"530_sub_college_01","phases":[{"id":"530_sub_college_01-P1","name":"전체","detail":"","count":107}],"count":107,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["530_sub_college_01"]},
+  {"id":"530_sub_college_01","type":"외전","detail":"530_sub_college_01","phases":[{"id":"530_sub_college_01-P1","name":"전체","detail":"","count":107}],"count":107,"stats":{"korean":107,"voice":0,"script":0,"review":0},"idKeys":["530_sub_college_01"],"changes":{"entries":107,"rows":107,"last":"2026-12-11T14:14:55.082Z"}},
   {"id":"531_sub_college_02","type":"외전","detail":"531_sub_college_02","phases":[{"id":"531_sub_college_02-P1","name":"전체","detail":"","count":90}],"count":90,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["531_sub_college_02"]},
   {"id":"532_sub_college_03","type":"외전","detail":"532_sub_college_03","phases":[{"id":"532_sub_college_03-P1","name":"전체","detail":"","count":107}],"count":107,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["532_sub_college_03"]},
   {"id":"534_sub_college_05","type":"외전","detail":"534_sub_college_05","phases":[{"id":"534_sub_college_05-P1","name":"전체","detail":"","count":109}],"count":109,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["534_sub_college_05"]}
