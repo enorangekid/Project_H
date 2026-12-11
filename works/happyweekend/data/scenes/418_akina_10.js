@@ -1,6 +1,6 @@
 window.PROJECT_H_SCENES=window.PROJECT_H_SCENES||{};
 window.PROJECT_H_SCENES["418_akina_10"]=[
-{"rowNumber":1,"id":"418_akina_10#1","kind":"text","speaker":"나레이션","english":"","japanese":"湊人くんがうちの会社にインターンシップに来て、あっという間に数日が経っていた。","korean":"준형이가 우리 회사에 인턴십으로 온 지 순식간에 며칠이 지났다.","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},
+{"rowNumber":1,"id":"418_akina_10#1","kind":"text","speaker":"나레이션","english":"","japanese":"湊人くんがうちの会社にインターンシップに来て、あっという間に数日が経っていた。","korean":"준형이가 우리 회사에 인턴십으로 오고 순식간에 며칠이 지나 있었다.","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},
 {"rowNumber":2,"id":"418_akina_10#2","kind":"text","speaker":"윤서진","english":"","japanese":"「…………」","korean":"“…………”","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},
 {"rowNumber":3,"id":"418_akina_10#3","kind":"text","speaker":"이준형","english":"","japanese":"「ううん……これはこっちで良いのか？　いやでもな……微妙に必要ない気もするし……」","korean":"“으음…… 이건 이쪽이면 되나? 아니 그래도…… 미묘하게 필요 없는 것 같기도 하고……”","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},
 {"rowNumber":4,"id":"418_akina_10#4","kind":"text","speaker":"이준형","english":"","japanese":"「テンプレートはあるんだから、形にするならそれに当てはめるだけで良いはずなんだけど……あれぇ？」","korean":"“템플릿은 있으니까 형태로 만들려면 거기 맞춰 넣기만 하면 될 텐데…… 어라~?”","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},
@@ -76,7 +76,7 @@ window.PROJECT_H_SCENES["418_akina_10"]=[
 {"rowNumber":74,"id":"418_akina_10#74","kind":"text","speaker":"나레이션","english":"","japanese":"さっきまで良い先輩を演じていたのに、彼の目がなくなった途端にこれだ。","korean":"아까까지 좋은 선배를 연기하더니, 그의 눈이 없어지자마자 이거다.","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},
 {"rowNumber":75,"id":"418_akina_10#75","kind":"text","speaker":"윤서진","english":"","japanese":"「もう……あなたたちまで休憩するつもり？」","korean":"“정말……. 너희까지 쉴 생각이야?”","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},
 {"rowNumber":76,"id":"418_akina_10#76","kind":"text","speaker":"여직원 A","english":"","japanese":"「だって、しかたないじゃないですか。インターンとはいえ後輩くんの前でダラッとしたところ見せられないですし」","korean":"“그치만 어쩔 수 없잖아요. 인턴이라도 후배 앞에서 늘어진 모습 보일 순 없고요.”","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},
-{"rowNumber":77,"id":"418_akina_10#77","kind":"text","speaker":"여직원 B","english":"","japanese":"「秋奈主任だって、いつもよりビシッとキメてません？」","korean":"“서진 주임님도 평소보다 각 잡고 계시지 않아요?”","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},
+{"rowNumber":77,"id":"418_akina_10#77","kind":"text","speaker":"여직원 B","english":"","japanese":"「秋奈主任だって、いつもよりビシッとキメてません？」","korean":"“윤 주임님도 평소보다 각 잡고 계시지 않아요?”","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},
 {"rowNumber":78,"id":"418_akina_10#78","kind":"text","speaker":"여직원 B","english":"","japanese":"「でも、その気持ちもわかる気がします。だって、山吹くんって可愛いし！」","korean":"“그래도 그 마음도 알 것 같아요. 그치만 이준형 군 귀엽잖아요!”","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},
 {"rowNumber":79,"id":"418_akina_10#79","kind":"text","speaker":"윤서진","english":"","japanese":"「……可愛い？」","korean":"“……귀여워?”","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},
 {"rowNumber":80,"id":"418_akina_10#80","kind":"text","speaker":"여직원 A","english":"","japanese":"「わかる～。頑張ってる年下男子ってきゅんきゅんしちゃうんだよね！」","korean":"“알지~. 열심히 하는 연하 남자애는 설레잖아!”","recordingScript":"","memo":"","voice":"","phaseId":"418_akina_10-P1"},

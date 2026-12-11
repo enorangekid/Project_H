@@ -108,5 +108,7 @@ window.PROJECT_H_CHANGES["534_sub_college_05"]=[
 {"t":"2026-12-11T14:16:42.461Z","batch":"b20261211-231642","note":"한국어 번역","id":"534_sub_college_05#106","rowNumber":106,"field":"korean","before":"","after":"“필요 없거든.”<"},
 {"t":"2026-12-11T14:16:42.461Z","batch":"b20261211-231642","note":"한국어 번역","id":"534_sub_college_05#107","rowNumber":107,"field":"korean","before":"","after":"그 후 10분 뒤 전원 부활해서 강의는 평소대로 시작되었다."},
 {"t":"2026-12-11T14:16:42.461Z","batch":"b20261211-231642","note":"한국어 번역","id":"534_sub_college_05#108","rowNumber":108,"field":"korean","before":"","after":"강의실에서 핫플레이트를 쓴 고기구이는 모든 강의가 끝난 뒤에 하라는 지시가 나온 데는 놀랐다."},
-{"t":"2026-12-11T14:16:42.461Z","batch":"b20261211-231642","note":"한국어 번역","id":"534_sub_college_05#109","rowNumber":109,"field":"korean","before":"","after":"(금지는 아니구나……)"}
+{"t":"2026-12-11T14:16:42.461Z","batch":"b20261211-231642","note":"한국어 번역","id":"534_sub_college_05#109","rowNumber":109,"field":"korean","before":"","after":"(금지는 아니구나……)"},
+{"t":"2026-12-11T14:31:07.458Z","batch":"b20261211-233107","note":"전체 검수","id":"534_sub_college_05#2","rowNumber":2,"field":"korean","before":"예를 들면 이른 도시락 업계.","after":"예를 들면, 점심 전에 몰래 먹는 도시락 업계."},
+{"t":"2026-12-11T14:31:07.458Z","batch":"b20261211-233107","note":"전체 검수","id":"534_sub_college_05#98","rowNumber":98,"field":"korean","before":"“아아, 잘 다녀와라(저세상에).”","after":"“아아, 저세상 잘 다녀와라.”"}
 ];

@@ -223,5 +223,6 @@ window.PROJECT_H_CHANGES["217_hinata_07"]=[
 {"t":"2026-12-11T12:41:34.556Z","batch":"b20261211-214134","note":"한국어 번역","id":"217_hinata_07#221","rowNumber":221,"field":"korean","before":"","after":"“자아, 선배.”"},
 {"t":"2026-12-11T12:41:34.556Z","batch":"b20261211-214134","note":"한국어 번역","id":"217_hinata_07#222","rowNumber":222,"field":"korean","before":"","after":"부드러운 손에 이끌렸다."},
 {"t":"2026-12-11T12:41:34.556Z","batch":"b20261211-214134","note":"한국어 번역","id":"217_hinata_07#223","rowNumber":223,"field":"korean","before":"","after":"발걸음은 현관을 넘어 거실로."},
-{"t":"2026-12-11T12:41:34.556Z","batch":"b20261211-214134","note":"한국어 번역","id":"217_hinata_07#224","rowNumber":224,"field":"korean","before":"","after":"나를 소파에 앉힌 지아는 장난스럽게―― 요염하게 웃었다."}
+{"t":"2026-12-11T12:41:34.556Z","batch":"b20261211-214134","note":"한국어 번역","id":"217_hinata_07#224","rowNumber":224,"field":"korean","before":"","after":"나를 소파에 앉힌 지아는 장난스럽게―― 요염하게 웃었다."},
+{"t":"2026-12-11T14:30:19.778Z","batch":"b20261211-233019","note":"전체 검수","id":"217_hinata_07#154","rowNumber":154,"field":"korean","before":"“이거……. 열쇠, 예요?”","after":"“이거……. 열쇠예요?”"}
 ];

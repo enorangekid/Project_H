@@ -273,5 +273,8 @@ window.PROJECT_H_CHANGES["306_koharu_com_06"]=[
 {"t":"2026-12-11T13:04:47.029Z","batch":"b20261211-220447","note":"한국어 번역","id":"306_koharu_com_06#271","rowNumber":271,"field":"korean","before":"","after":"“아니! 아니야 아니야! 그냥 착각!”"},
 {"t":"2026-12-11T13:04:47.029Z","batch":"b20261211-220447","note":"한국어 번역","id":"306_koharu_com_06#272","rowNumber":272,"field":"korean","before":"","after":"하지만――."},
 {"t":"2026-12-11T13:04:47.029Z","batch":"b20261211-220447","note":"한국어 번역","id":"306_koharu_com_06#273","rowNumber":273,"field":"korean","before":"","after":"정말 그럴까?"},
-{"t":"2026-12-11T13:04:47.029Z","batch":"b20261211-220447","note":"한국어 번역","id":"306_koharu_com_06#274","rowNumber":274,"field":"korean","before":"","after":"그런 생각이 머리를 스쳤지만, 나는 답을 애매하게 남긴 채 귀갓길을 걸었다."}
+{"t":"2026-12-11T13:04:47.029Z","batch":"b20261211-220447","note":"한국어 번역","id":"306_koharu_com_06#274","rowNumber":274,"field":"korean","before":"","after":"그런 생각이 머리를 스쳤지만, 나는 답을 애매하게 남긴 채 귀갓길을 걸었다."},
+{"t":"2026-12-11T14:30:29.376Z","batch":"b20261211-233029","note":"전체 검수","id":"306_koharu_com_06#175","rowNumber":175,"field":"korean","before":"“얏, 정말…… 했겠다……! 머리까지 젖었잖아.”","after":"“얏, 정말…… 어디 두고 보자……! 머리까지 젖었잖아.”"},
+{"t":"2026-12-11T14:30:29.376Z","batch":"b20261211-233029","note":"전체 검수","id":"306_koharu_com_06#196","rowNumber":196,"field":"korean","before":"날린 물은 내 노림대로 소담 씨 몸의 중심을 맞혔다.","after":"날린 물은 내가 노린 대로 소담 씨 몸의 중심을 맞혔다."},
+{"t":"2026-12-11T14:30:29.376Z","batch":"b20261211-233029","note":"전체 검수","id":"306_koharu_com_06#226","rowNumber":226,"field":"korean","before":"“꺅……!? 정말, 했겠다.”","after":"“꺅……!? 정말, 어디 두고 봐.”"}
 ];

@@ -65,5 +65,7 @@ window.PROJECT_H_CHANGES["325_koharu_ep"]=[
 {"t":"2026-12-11T13:23:56.019Z","batch":"b20261211-222356","note":"한국어 번역","id":"325_koharu_ep#63","rowNumber":63,"field":"korean","before":"","after":"“그……”"},
 {"t":"2026-12-11T13:23:56.019Z","batch":"b20261211-222356","note":"한국어 번역","id":"325_koharu_ep#64","rowNumber":64,"field":"korean","before":"","after":"“……………………”"},
 {"t":"2026-12-11T13:23:56.019Z","batch":"b20261211-222356","note":"한국어 번역","id":"325_koharu_ep#65","rowNumber":65,"field":"korean","before":"","after":"“네, 기꺼이.”"},
-{"t":"2026-12-11T13:23:56.019Z","batch":"b20261211-222356","note":"한국어 번역","id":"325_koharu_ep#66","rowNumber":66,"field":"korean","before":"","after":"기쁨의 눈물을 눈가에 넘치게 하며 소담 씨는 활짝 웃었다."}
+{"t":"2026-12-11T13:23:56.019Z","batch":"b20261211-222356","note":"한국어 번역","id":"325_koharu_ep#66","rowNumber":66,"field":"korean","before":"","after":"기쁨의 눈물을 눈가에 넘치게 하며 소담 씨는 활짝 웃었다."},
+{"t":"2026-12-11T14:30:40.243Z","batch":"b20261211-233040","note":"전체 검수","id":"325_koharu_ep#43","rowNumber":43,"field":"korean","before":"“저, 정말…… 그렇지 않아. 전부 준형이가 열심히 해 왔기 때문인걸.”","after":"“정, 정말…… 그렇지 않아. 전부 준형이가 열심히 해 왔기 때문인걸.”"},
+{"t":"2026-12-11T14:30:40.243Z","batch":"b20261211-233040","note":"전체 검수","id":"325_koharu_ep#57","rowNumber":57,"field":"korean","before":"“그…… 게요, 무사히 요리사라고 자칭할 수 있을 것 같아서…… 라는 건 아닌데요, 그……”","after":"“그…… 그게요, 무사히 요리사라고 자칭할 수 있을 것 같아서…… 라는 건 아닌데요, 그……”"}
 ];

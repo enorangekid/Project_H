@@ -119,5 +119,6 @@ window.PROJECT_H_CHANGES["525_sub_town_06"]=[
 {"t":"2026-12-11T14:14:17.265Z","batch":"b20261211-231417","note":"한국어 번역","id":"525_sub_town_06#117","rowNumber":117,"field":"korean","before":"","after":"“나, 현질도 이 게임도 그만둘게.”"},
 {"t":"2026-12-11T14:14:17.265Z","batch":"b20261211-231417","note":"한국어 번역","id":"525_sub_town_06#118","rowNumber":118,"field":"korean","before":"","after":"“게임은 될 수 있으면 계속해 줘!?”<"},
 {"t":"2026-12-11T14:14:17.265Z","batch":"b20261211-231417","note":"한국어 번역","id":"525_sub_town_06#119","rowNumber":119,"field":"korean","before":"","after":"현질도 드립도 그 자리 텐션만으로 하면 후회한다."},
-{"t":"2026-12-11T14:14:17.265Z","batch":"b20261211-231417","note":"한국어 번역","id":"525_sub_town_06#120","rowNumber":120,"field":"korean","before":"","after":"나는 또 현명해졌다."}
+{"t":"2026-12-11T14:14:17.265Z","batch":"b20261211-231417","note":"한국어 번역","id":"525_sub_town_06#120","rowNumber":120,"field":"korean","before":"","after":"나는 또 현명해졌다."},
+{"t":"2026-12-11T14:31:06.115Z","batch":"b20261211-233106","note":"전체 검수","id":"525_sub_town_06#26","rowNumber":26,"field":"korean","before":"“좋았어~! 이걸로 열 번째애!\nMAX 초대 특전 겟!!!”<","after":"“좋았어~! 이걸로 열 번째에!⏎MAX 초대 특전 겟!!!”<"}
 ];

@@ -344,5 +344,8 @@ window.PROJECT_H_CHANGES["329_koharu_h04"]=[
 {"t":"2026-12-11T13:30:48.033Z","batch":"b20261211-223048","note":"한국어 번역","id":"329_koharu_h04#342","rowNumber":342,"field":"korean","before":"","after":"“하아, 하아…… 준형아, 정말 좋아……”"},
 {"t":"2026-12-11T13:30:48.033Z","batch":"b20261211-223048","note":"한국어 번역","id":"329_koharu_h04#343","rowNumber":343,"field":"korean","before":"","after":"“응, 쪽…… 으으으응…… 후, 쪽…… 응, 으으응……”"},
 {"t":"2026-12-11T13:30:48.033Z","batch":"b20261211-223048","note":"한국어 번역","id":"329_koharu_h04#344","rowNumber":344,"field":"korean","before":"","after":"몸을 포개듯 하며 사랑을 속삭였다."},
-{"t":"2026-12-11T13:30:48.033Z","batch":"b20261211-223048","note":"한국어 번역","id":"329_koharu_h04#345","rowNumber":345,"field":"korean","before":"","after":"그리고 우리는 입술을 겹쳤다."}
+{"t":"2026-12-11T13:30:48.033Z","batch":"b20261211-223048","note":"한국어 번역","id":"329_koharu_h04#345","rowNumber":345,"field":"korean","before":"","after":"그리고 우리는 입술을 겹쳤다."},
+{"t":"2026-12-11T14:30:42.337Z","batch":"b20261211-233042","note":"전체 검수","id":"329_koharu_h04#203","rowNumber":203,"field":"korean","before":"“……, 소담, 씨……”","after":"“……읏, 소담, 씨……”"},
+{"t":"2026-12-11T14:30:42.337Z","batch":"b20261211-233042","note":"전체 검수","id":"329_koharu_h04#239","rowNumber":239,"field":"korean","before":"“……, 가…… 쌀게요, 소담 씨……!!”","after":"“……읏, 가…… 쌀게요, 소담 씨……!!”"},
+{"t":"2026-12-11T14:30:42.337Z","batch":"b20261211-233042","note":"전체 검수","id":"329_koharu_h04#289","rowNumber":289,"field":"korean","before":"“……, 으, 아아앗……!”","after":"“……읏, 으, 아아앗……!”"}
 ];

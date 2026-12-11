@@ -158,5 +158,8 @@ window.PROJECT_H_CHANGES["102_yuki_com_02"]=[
 {"t":"2026-12-11T11:49:31.566Z","batch":"b20261211-204931","note":"한국어 번역","id":"102_yuki_com_02#158","rowNumber":158,"field":"korean","before":"","after":"“서로 그걸로 괜찮다면야 상관없지만……”"},
 {"t":"2026-12-11T11:49:31.566Z","batch":"b20261211-204931","note":"한국어 번역","id":"102_yuki_com_02#159","rowNumber":159,"field":"korean","before":"","after":"“이런 건 말이야, 괜히 옆에서 이러쿵저러쿵해 봤자 좋은 꼴을 못 보더라고.”"},
 {"t":"2026-12-11T11:49:31.566Z","batch":"b20261211-204931","note":"한국어 번역","id":"102_yuki_com_02#160","rowNumber":160,"field":"korean","before":"","after":"“뭐, 될 대로 되지 않을까?”"},
-{"t":"2026-12-11T11:49:31.566Z","batch":"b20261211-204931","note":"한국어 번역","id":"102_yuki_com_02#161","rowNumber":161,"field":"korean","before":"","after":"“……분명 그렇겠지.”"}
+{"t":"2026-12-11T11:49:31.566Z","batch":"b20261211-204931","note":"한국어 번역","id":"102_yuki_com_02#161","rowNumber":161,"field":"korean","before":"","after":"“……분명 그렇겠지.”"},
+{"t":"2026-12-11T14:29:52.396Z","batch":"b20261211-232952","note":"전체 검수","id":"102_yuki_com_02#22","rowNumber":22,"field":"korean","before":"“――라고 할 리가 없잖아.”","after":"“――그게 될 리가 없잖아.”"},
+{"t":"2026-12-11T14:29:52.396Z","batch":"b20261211-232952","note":"전체 검수","id":"102_yuki_com_02#66","rowNumber":66,"field":"korean","before":"“응, 확실히 좀 호화로워진 것 같기도 하다.”","after":"“응, 확실히 좀 호화로워진 것 같기도 해.”"},
+{"t":"2026-12-11T14:29:52.396Z","batch":"b20261211-232952","note":"전체 검수","id":"102_yuki_com_02#68","rowNumber":68,"field":"korean","before":"“이름하여 A＋B÷2 세트 완성! 이라고 할까.”","after":"“이름하여 A+B÷2 세트 완성! 이라고 할까.”"}
 ];

@@ -275,5 +275,8 @@ window.PROJECT_H_CHANGES["207_hinata_com_07"]=[
 {"t":"2026-12-11T12:29:37.640Z","batch":"b20261211-212937","note":"한국어 번역","id":"207_hinata_com_07#273","rowNumber":273,"field":"korean","before":"","after":"유쾌하고 즐겁고 멋진, 좋아하는 사람이 있고."},
 {"t":"2026-12-11T12:29:37.640Z","batch":"b20261211-212937","note":"한국어 번역","id":"207_hinata_com_07#274","rowNumber":274,"field":"korean","before":"","after":"채원 선배 말대로."},
 {"t":"2026-12-11T12:29:37.640Z","batch":"b20261211-212937","note":"한국어 번역","id":"207_hinata_com_07#275","rowNumber":275,"field":"korean","before":"","after":"이 사랑을 전력으로 즐겨 나가자고."},
-{"t":"2026-12-11T12:29:37.640Z","batch":"b20261211-212937","note":"한국어 번역","id":"207_hinata_com_07#276","rowNumber":276,"field":"korean","before":"","after":"그렇게 생각했다."}
+{"t":"2026-12-11T12:29:37.640Z","batch":"b20261211-212937","note":"한국어 번역","id":"207_hinata_com_07#276","rowNumber":276,"field":"korean","before":"","after":"그렇게 생각했다."},
+{"t":"2026-12-11T14:30:12.565Z","batch":"b20261211-233012","note":"전체 검수","id":"207_hinata_com_07#17","rowNumber":17,"field":"korean","before":"“엇, 괜찮아요!?”","after":"“엇, 그래도 돼요!?”"},
+{"t":"2026-12-11T14:30:12.565Z","batch":"b20261211-233012","note":"전체 검수","id":"207_hinata_com_07#94","rowNumber":94,"field":"korean","before":"“헤에~, 그럼 점원님의 추천은?”","after":"“헤에~, 그럼 점원분 추천은?”"},
+{"t":"2026-12-11T14:30:12.565Z","batch":"b20261211-233012","note":"전체 검수","id":"207_hinata_com_07#213","rowNumber":213,"field":"korean","before":"“유나 선배가 준형 선배에게 향하는 그게 연애 감정인지 아닌지는 본인만 알겠지만, 그와 맞먹는……”","after":"“유나 선배가 준형 선배에게 보내는 그 마음이 연애 감정인지 아닌지는 본인만 알겠지만, 그와 맞먹는……”"}
 ];

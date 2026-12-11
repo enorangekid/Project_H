@@ -113,5 +113,6 @@ window.PROJECT_H_CHANGES["210_hinata_com_10"]=[
 {"t":"2026-12-11T12:31:50.185Z","batch":"b20261211-213150","note":"한국어 번역","id":"210_hinata_com_10#111","rowNumber":111,"field":"korean","before":"","after":"“후후훗.”"},
 {"t":"2026-12-11T12:31:50.185Z","batch":"b20261211-213150","note":"한국어 번역","id":"210_hinata_com_10#112","rowNumber":112,"field":"korean","before":"","after":"“……네네.”"},
 {"t":"2026-12-11T12:31:50.185Z","batch":"b20261211-213150","note":"한국어 번역","id":"210_hinata_com_10#113","rowNumber":113,"field":"korean","before":"","after":"기운차게 모래사장을 달려 나가는 지아의 등을 쫓아가면서도――"},
-{"t":"2026-12-11T12:31:50.185Z","batch":"b20261211-213150","note":"한국어 번역","id":"210_hinata_com_10#114","rowNumber":114,"field":"korean","before":"","after":"내 가슴은 확실히 두근두근 뛰고 있었다."}
+{"t":"2026-12-11T12:31:50.185Z","batch":"b20261211-213150","note":"한국어 번역","id":"210_hinata_com_10#114","rowNumber":114,"field":"korean","before":"","after":"내 가슴은 확실히 두근두근 뛰고 있었다."},
+{"t":"2026-12-11T14:30:14.769Z","batch":"b20261211-233014","note":"전체 검수","id":"210_hinata_com_10#23","rowNumber":23,"field":"korean","before":"알 것 같기도 하고, 모르겠기도 하고.","after":"알 것 같기도 하고, 모를 것 같기도 하다."}
 ];

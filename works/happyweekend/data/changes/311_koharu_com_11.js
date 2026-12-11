@@ -175,5 +175,6 @@ window.PROJECT_H_CHANGES["311_koharu_com_11"]=[
 {"t":"2026-12-11T13:09:09.659Z","batch":"b20261211-220909","note":"한국어 번역","id":"311_koharu_com_11#174","rowNumber":174,"field":"korean","before":"","after":"나는 나의 한심함에 맹렬한 후회를 느꼈다."},
 {"t":"2026-12-11T13:09:09.659Z","batch":"b20261211-220909","note":"한국어 번역","id":"311_koharu_com_11#175","rowNumber":175,"field":"korean","before":"","after":"하지만."},
 {"t":"2026-12-11T13:09:09.659Z","batch":"b20261211-220909","note":"한국어 번역","id":"311_koharu_com_11#176","rowNumber":176,"field":"korean","before":"","after":"“준형이랑 데이트라……”"},
-{"t":"2026-12-11T13:09:09.659Z","batch":"b20261211-220909","note":"한국어 번역","id":"311_koharu_com_11#177","rowNumber":177,"field":"korean","before":"","after":"동시에 따뜻한 마음도 북받쳐 올라, 저도 모르게 폰을 꼭 끌어안았다."}
+{"t":"2026-12-11T13:09:09.659Z","batch":"b20261211-220909","note":"한국어 번역","id":"311_koharu_com_11#177","rowNumber":177,"field":"korean","before":"","after":"동시에 따뜻한 마음도 북받쳐 올라, 저도 모르게 폰을 꼭 끌어안았다."},
+{"t":"2026-12-11T14:30:31.380Z","batch":"b20261211-233031","note":"전체 검수","id":"311_koharu_com_11#31","rowNumber":31,"field":"korean","before":"“인상 나빠지고 싶지 않아……”","after":"“인상을 나쁘게 남기고 싶지 않아……”"}
 ];

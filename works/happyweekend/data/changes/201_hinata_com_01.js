@@ -168,5 +168,9 @@ window.PROJECT_H_CHANGES["201_hinata_com_01"]=[
 {"t":"2026-12-11T12:23:21.286Z","batch":"b20261211-212321","note":"한국어 번역","id":"201_hinata_com_01#167","rowNumber":167,"field":"korean","before":"","after":"“알겠습니다!”"},
 {"t":"2026-12-11T12:23:21.286Z","batch":"b20261211-212321","note":"한국어 번역","id":"201_hinata_com_01#168","rowNumber":168,"field":"korean","before":"","after":"“후훗, 건방지게 굴어서 죄송해요. 그럼 또 봬요, 실례할게요.”"},
 {"t":"2026-12-11T12:23:21.286Z","batch":"b20261211-212321","note":"한국어 번역","id":"201_hinata_com_01#170","rowNumber":170,"field":"korean","before":"","after":"가볍게 고개를 숙이고 지아가 떠나갔다."},
-{"t":"2026-12-11T12:23:21.286Z","batch":"b20261211-212321","note":"한국어 번역","id":"201_hinata_com_01#171","rowNumber":171,"field":"korean","before":"","after":"결과적으로 선배로서의 위엄은 조금 잃었지만, 이렇게 지아와 즐겁게 점심을 먹었으니…… 뭐, 잘된 걸까?"}
+{"t":"2026-12-11T12:23:21.286Z","batch":"b20261211-212321","note":"한국어 번역","id":"201_hinata_com_01#171","rowNumber":171,"field":"korean","before":"","after":"결과적으로 선배로서의 위엄은 조금 잃었지만, 이렇게 지아와 즐겁게 점심을 먹었으니…… 뭐, 잘된 걸까?"},
+{"t":"2026-12-11T14:30:08.366Z","batch":"b20261211-233008","note":"전체 검수","id":"201_hinata_com_01#61","rowNumber":61,"field":"korean","before":"“새 오천 원권은 직원분께 말하면 바꿔 주세요.”","after":"“새 오천 원권은 직원분께 말하면 바꿔 줘요.”"},
+{"t":"2026-12-11T14:30:08.366Z","batch":"b20261211-233008","note":"전체 검수","id":"201_hinata_com_01#133","rowNumber":133,"field":"korean","before":"　죠","after":"　어"},
+{"t":"2026-12-11T14:30:08.366Z","batch":"b20261211-233008","note":"전체 검수","id":"201_hinata_com_01#134","rowNumber":134,"field":"korean","before":"　네","after":"　요"},
+{"t":"2026-12-11T14:30:08.366Z","batch":"b20261211-233008","note":"전체 검수","id":"201_hinata_com_01#86","rowNumber":86,"field":"korean","before":"“안 줄 거예요?”","after":"“안 줄 거예요.”"}
 ];

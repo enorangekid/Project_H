@@ -86,5 +86,6 @@ window.PROJECT_H_CHANGES["223_hinata_ep"]=[
 {"t":"2026-12-11T12:47:57.049Z","batch":"b20261211-214757","note":"한국어 번역","id":"223_hinata_ep#84","rowNumber":84,"field":"korean","before":"","after":"내 말에 고개를 끄덕였다."},
 {"t":"2026-12-11T12:47:57.049Z","batch":"b20261211-214757","note":"한국어 번역","id":"223_hinata_ep#85","rowNumber":85,"field":"korean","before":"","after":"“네……”"},
 {"t":"2026-12-11T12:47:57.049Z","batch":"b20261211-214757","note":"한국어 번역","id":"223_hinata_ep#86","rowNumber":86,"field":"korean","before":"","after":"“좋아해요. 좋아해. 좋아해. 너무 좋아.”"},
-{"t":"2026-12-11T12:47:57.049Z","batch":"b20261211-214757","note":"한국어 번역","id":"223_hinata_ep#87","rowNumber":87,"field":"korean","before":"","after":"“당신을―― 사랑해요.”"}
+{"t":"2026-12-11T12:47:57.049Z","batch":"b20261211-214757","note":"한국어 번역","id":"223_hinata_ep#87","rowNumber":87,"field":"korean","before":"","after":"“당신을―― 사랑해요.”"},
+{"t":"2026-12-11T14:30:22.540Z","batch":"b20261211-233022","note":"전체 검수","id":"223_hinata_ep#23","rowNumber":23,"field":"korean","before":"“가져야 할 건 우정 파워구나.”","after":"“역시 우정 파워가 최고구나.”"}
 ];

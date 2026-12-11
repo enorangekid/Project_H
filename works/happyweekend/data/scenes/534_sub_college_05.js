@@ -1,7 +1,7 @@
 window.PROJECT_H_SCENES=window.PROJECT_H_SCENES||{};
 window.PROJECT_H_SCENES["534_sub_college_05"]=[
 {"rowNumber":1,"id":"534_sub_college_05#1","kind":"text","speaker":"나레이션","english":"","japanese":"世の中には、想像もできない世界がある。","korean":"세상에는 상상도 못 할 세계가 있다.","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
-{"rowNumber":2,"id":"534_sub_college_05#2","kind":"text","speaker":"나레이션","english":"","japanese":"例えば、早弁界隈。","korean":"예를 들면 이른 도시락 업계.","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
+{"rowNumber":2,"id":"534_sub_college_05#2","kind":"text","speaker":"나레이션","english":"","japanese":"例えば、早弁界隈。","korean":"예를 들면, 점심 전에 몰래 먹는 도시락 업계.","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
 {"rowNumber":3,"id":"534_sub_college_05#3","kind":"text","speaker":"나레이션","english":"","japanese":"多種多様なお弁当でバリエーションがある中、こいつらは違った。","korean":"다양한 도시락으로 각양각색인 가운데 이 녀석들은 달랐다.","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
 {"rowNumber":4,"id":"534_sub_college_05#4","kind":"text","speaker":"금발","english":"","japanese":"「これ焼けてんじゃね？」","korean":"“이거 익은 거 아니야?”","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
 {"rowNumber":5,"id":"534_sub_college_05#5","kind":"text","speaker":"삭발 남자","english":"","japanese":"「キノコもう良さそうだぞ」","korean":"“버섯 이제 괜찮을 것 같은데.”","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
@@ -97,7 +97,7 @@ window.PROJECT_H_SCENES["534_sub_college_05"]=[
 {"rowNumber":95,"id":"534_sub_college_05#95","kind":"text","speaker":"나레이션","english":"","japanese":"ありがとう、俺の口車に合わせてくれて。","korean":"고마워, 내 말솜씨에 맞춰 줘서.","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
 {"rowNumber":96,"id":"534_sub_college_05#96","kind":"text","speaker":"최도현","english":"","japanese":"「？　まあいいけど……」","korean":"“? 뭐, 상관없지만……”","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
 {"rowNumber":97,"id":"534_sub_college_05#97","kind":"text","speaker":"최도현","english":"","japanese":"「あ、ウィンナー美味しそう。食べていい？」","korean":"“아, 소시지 맛있겠다. 먹어도 돼?”","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
-{"rowNumber":98,"id":"534_sub_college_05#98","kind":"text","speaker":"이준형","english":"","japanese":"「ああ、逝ってらっしゃい」","korean":"“아아, 잘 다녀와라(저세상에).”","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
+{"rowNumber":98,"id":"534_sub_college_05#98","kind":"text","speaker":"이준형","english":"","japanese":"「ああ、逝ってらっしゃい」","korean":"“아아, 저세상 잘 다녀와라.”","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
 {"rowNumber":99,"id":"534_sub_college_05#99","kind":"text","speaker":"최도현","english":"","japanese":"「もぐっ……あ、おいし……ふぬっ！？」","korean":"“우물…… 아, 맛있…… 후눗!?”","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
 {"rowNumber":100,"id":"534_sub_college_05#100","kind":"text","speaker":"최도현","english":"","japanese":"「ぐっ、謀ったな……みな……と……！」","korean":"“큭, 속였구나…… 준…… 형……!”","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},
 {"rowNumber":101,"id":"534_sub_college_05#101","kind":"text","speaker":"나레이션","english":"","japanese":"倒れる彼方。","korean":"쓰러지는 도현이.","recordingScript":"","memo":"","voice":"","phaseId":"534_sub_college_05-P1"},

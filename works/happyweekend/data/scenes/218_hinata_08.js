@@ -60,7 +60,7 @@ window.PROJECT_H_SCENES["218_hinata_08"]=[
 {"rowNumber":58,"id":"218_hinata_08#58","kind":"text","speaker":"서지아","english":"","japanese":"「わぁい。髪乾かしたら見よぉっと♪」","korean":"“와아. 머리 말리고 봐야지♪”","recordingScript":"","memo":"","voice":"","phaseId":"218_hinata_08-P1"},
 {"rowNumber":59,"id":"218_hinata_08#59","kind":"text","speaker":"서지아","english":"","japanese":"「…………」","korean":"“…………”","recordingScript":"","memo":"","voice":"","phaseId":"218_hinata_08-P1"},
 {"rowNumber":60,"id":"218_hinata_08#60","kind":"text","speaker":"리포터","english":"","japanese":"「オウサマペンギンの群れがいます。かわいいですね～っ♪」","korean":"“킹펭귄 무리가 있습니다. 귀엽네요~♪”","recordingScript":"","memo":"","voice":"","phaseId":"218_hinata_08-P1"},
-{"rowNumber":61,"id":"218_hinata_08#61","kind":"text","speaker":"리포터","english":"","japanese":"「あっ、あれは子供でしょうか。親よりも太ってますよ？」","korean":"“앗, 저건 새끼일까요? 부모보다 뚱뚱해요?”","recordingScript":"","memo":"","voice":"","phaseId":"218_hinata_08-P1"},
+{"rowNumber":61,"id":"218_hinata_08#61","kind":"text","speaker":"리포터","english":"","japanese":"「あっ、あれは子供でしょうか。親よりも太ってますよ？」","korean":"“앗, 저건 새끼일까요? 부모보다 뚱뚱하네요?”","recordingScript":"","memo":"","voice":"","phaseId":"218_hinata_08-P1"},
 {"rowNumber":62,"id":"218_hinata_08#62","kind":"text","speaker":"서지아","english":"","japanese":"「むむむ……かわいい……っ」","korean":"“으으음…… 귀여워……”","recordingScript":"","memo":"","voice":"","phaseId":"218_hinata_08-P1"},
 {"rowNumber":63,"id":"218_hinata_08#63","kind":"text","speaker":"서지아","english":"","japanese":"「はわぁ……。ころころしてる……」","korean":"“하와아……. 데굴데굴해……”","recordingScript":"","memo":"","voice":"","phaseId":"218_hinata_08-P1"},
 {"rowNumber":64,"id":"218_hinata_08#64","kind":"text","speaker":"이준형","english":"","japanese":"「陽向？」","korean":"“지아야?”","recordingScript":"","memo":"","voice":"","phaseId":"218_hinata_08-P1"},

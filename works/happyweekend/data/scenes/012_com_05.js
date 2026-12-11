@@ -217,7 +217,7 @@ window.PROJECT_H_SCENES["012_com_05"]=[
 {"rowNumber":215,"id":"012_com_05#215","kind":"text","speaker":"서지아","english":"","japanese":"「先輩」","korean":"“선배.”","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
 {"rowNumber":216,"id":"012_com_05#216","kind":"text","speaker":"이준형","english":"","japanese":"「うん？」","korean":"“응?”","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
 {"rowNumber":217,"id":"012_com_05#217","kind":"text","speaker":"서지아","english":"","japanese":"「私、もっと頑張ります」","korean":"“저 더 열심히 할게요.”","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
-{"rowNumber":218,"id":"012_com_05#218","kind":"text","speaker":"서지아","english":"","japanese":"「もっと頑張っておしゃれして……先輩が相手にならないくらい可愛くなります」","korean":"“더 열심히 꾸며서…… 선배는 눈에 안 들어올 정도로 예뻐질 거예요.”","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
+{"rowNumber":218,"id":"012_com_05#218","kind":"text","speaker":"서지아","english":"","japanese":"「もっと頑張っておしゃれして……先輩が相手にならないくらい可愛くなります」","korean":"“더 열심히 꾸며서…… 선배가 감당 못 할 만큼 예뻐질 거예요.”","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
 {"rowNumber":219,"id":"012_com_05#219","kind":"text","speaker":"서지아","english":"","japanese":"「だから、その時は今日のお礼としてデートしてあげてもいいですよ」","korean":"“그러니까 그때는 오늘 고마웠던 값으로 데이트해 드릴게요.”","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
 {"rowNumber":220,"id":"012_com_05#220","kind":"text","speaker":"나레이션","english":"","japanese":"水瓶さんは少し恥ずかしそうにしながらも、茶目っ気な笑みを浮かべそう言ってくる。","korean":"지아는 조금 쑥스러워하면서도 장난스러운 미소를 지었다.","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
 {"rowNumber":221,"id":"012_com_05#221","kind":"text","speaker":"나레이션","english":"","japanese":"その様子は少し生意気ではあるものの――。","korean":"조금 건방져 보이기도 했지만…….","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
@@ -239,7 +239,7 @@ window.PROJECT_H_SCENES["012_com_05"]=[
 {"rowNumber":237,"id":"012_com_05#237","kind":"text","speaker":"사장님","english":"","japanese":"「んで？　先輩らしいことできたか？」","korean":"“그래서? 선배 노릇은 좀 했어?”","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
 {"rowNumber":238,"id":"012_com_05#238","kind":"text","speaker":"이준형","english":"","japanese":"「……おかげさまで」","korean":"“……덕분에요.”","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
 {"rowNumber":239,"id":"012_com_05#239","kind":"text","speaker":"나레이션","english":"","japanese":"そう返すと、マスターは満足そうに頷く。","korean":"내가 그렇게 대답하자 사장님은 만족스러운 듯 고개를 끄덕였다.","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
-{"rowNumber":240,"id":"012_com_05#240","kind":"text","speaker":"사장님","english":"","japanese":"「それじゃ、１時間遅く入る分、今日はいつもよりも頑張ってもらいますか」","korean":"“그럼 한 시간 늦춘 만큼 오늘은 평소보다 더 열심히 해 주셔야겠는데.”","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
+{"rowNumber":240,"id":"012_com_05#240","kind":"text","speaker":"사장님","english":"","japanese":"「それじゃ、１時間遅く入る分、今日はいつもよりも頑張ってもらいますか」","korean":"“그럼 한 시간 늦게 시작한 만큼 오늘은 평소보다 더 열심히 해 줘야겠는데.”","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
 {"rowNumber":241,"id":"012_com_05#241","kind":"text","speaker":"이준형","english":"","japanese":"「はーい」","korean":"“네에.”","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"},
 {"rowNumber":242,"id":"012_com_05#242","kind":"text","speaker":"나레이션","english":"","japanese":"こうして、シフトより１時間遅いバイトが始まるのだった。","korean":"그렇게 평소보다 한 시간 늦게 알바를 시작했다.","recordingScript":"","memo":"","voice":"","phaseId":"012_com_05-P1"}
 ];

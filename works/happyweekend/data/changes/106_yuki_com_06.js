@@ -197,5 +197,8 @@ window.PROJECT_H_CHANGES["106_yuki_com_06"]=[
 {"t":"2026-12-11T11:53:08.258Z","batch":"b20261211-205308","note":"한국어 번역","id":"106_yuki_com_06#195","rowNumber":195,"field":"korean","before":"","after":"“괜찮아.”"},
 {"t":"2026-12-11T11:53:08.258Z","batch":"b20261211-205308","note":"한국어 번역","id":"106_yuki_com_06#196","rowNumber":196,"field":"korean","before":"","after":"“――단, 이대로 토하면 평생 용서 안 할 거야.”"},
 {"t":"2026-12-11T11:53:08.258Z","batch":"b20261211-205308","note":"한국어 번역","id":"106_yuki_com_06#197","rowNumber":197,"field":"korean","before":"","after":"“……노력…… 하겠습니다……”"},
-{"t":"2026-12-11T11:53:08.258Z","batch":"b20261211-205308","note":"한국어 번역","id":"106_yuki_com_06#198","rowNumber":198,"field":"korean","before":"","after":"쥐어짜듯 대답하는 준형이를 부축하며 어떻게든 화장실까지 데려갔다――."}
+{"t":"2026-12-11T11:53:08.258Z","batch":"b20261211-205308","note":"한국어 번역","id":"106_yuki_com_06#198","rowNumber":198,"field":"korean","before":"","after":"쥐어짜듯 대답하는 준형이를 부축하며 어떻게든 화장실까지 데려갔다――."},
+{"t":"2026-12-11T14:22:26.481Z","batch":"b20261211-232226","note":"검수","id":"106_yuki_com_06#162","rowNumber":162,"field":"korean","before":"벌써 자고 있고……","after":"“벌써 자고 있고……”"},
+{"t":"2026-12-11T14:29:55.174Z","batch":"b20261211-232955","note":"전체 검수","id":"106_yuki_com_06#88","rowNumber":88,"field":"korean","before":"“승패는 딱히 아무래도 상관없는데……”","after":"“승패는 딱히 상관없는데……”"},
+{"t":"2026-12-11T14:29:55.174Z","batch":"b20261211-232955","note":"전체 검수","id":"106_yuki_com_06#134","rowNumber":134,"field":"korean","before":"“그쵸?”","after":"“그치?”"}
 ];

@@ -106,5 +106,6 @@ window.PROJECT_H_CHANGES["530_sub_college_01"]=[
 {"t":"2026-12-11T14:14:55.082Z","batch":"b20261211-231455","note":"한국어 번역","id":"530_sub_college_01#104","rowNumber":104,"field":"korean","before":"","after":"“아무래도 좋으니까 술이나 마시러 가자.”"},
 {"t":"2026-12-11T14:14:55.082Z","batch":"b20261211-231455","note":"한국어 번역","id":"530_sub_college_01#105","rowNumber":105,"field":"korean","before":"","after":"“그것도 그렇네.”"},
 {"t":"2026-12-11T14:14:55.082Z","batch":"b20261211-231455","note":"한국어 번역","id":"530_sub_college_01#106","rowNumber":106,"field":"korean","before":"","after":"그 후 한동안 우리 사이에서 ‘아무래도 좋다’가 작은 유행어가 된 건 여기서만 하는 비밀이다."},
-{"t":"2026-12-11T14:14:55.082Z","batch":"b20261211-231455","note":"한국어 번역","id":"530_sub_college_01#107","rowNumber":107,"field":"korean","before":"","after":"아무래도 좋지만."}
+{"t":"2026-12-11T14:14:55.082Z","batch":"b20261211-231455","note":"한국어 번역","id":"530_sub_college_01#107","rowNumber":107,"field":"korean","before":"","after":"아무래도 좋지만."},
+{"t":"2026-12-11T14:31:06.787Z","batch":"b20261211-233106","note":"전체 검수","id":"530_sub_college_01#90","rowNumber":90,"field":"korean","before":"“싫어! 대학 생활을 그런 불모지 같은 담론만 하다 끝내고 싶지 않다고!”","after":"“싫어! 대학 생활을 그런 부질없는 얘기만 하다 끝내고 싶지 않다고!”"}
 ];
