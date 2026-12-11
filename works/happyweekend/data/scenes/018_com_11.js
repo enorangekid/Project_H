@@ -91,7 +91,7 @@ window.PROJECT_H_SCENES["018_com_11"]=[
 {"rowNumber":89,"id":"018_com_11#89","kind":"text","speaker":"나레이션","english":"","japanese":"珍しく二人共認めたぞ？","korean":"웬일로 둘 다 인정하네?","recordingScript":"","memo":"","voice":"","phaseId":"018_com_11-P1"},
 {"rowNumber":90,"id":"018_com_11#90","kind":"text","speaker":"박건우","english":"","japanese":"「じゃあ……」","korean":"“그럼…….”","recordingScript":"","memo":"","voice":"","phaseId":"018_com_11-P1"},
 {"rowNumber":91,"id":"018_com_11#91","kind":"text","speaker":"김채원","english":"","japanese":"「うん」","korean":"“응.”","recordingScript":"","memo":"","voice":"","phaseId":"018_com_11-P1"},
-{"rowNumber":92,"id":"018_com_11#92","kind":"text","speaker":"박건우·김채원","english":"","japanese":"「カンニング方法考える？」","korean":"“컨닝할 방법부터 생각해 볼까?”","recordingScript":"","memo":"","voice":"","phaseId":"018_com_11-P1"},
+{"rowNumber":92,"id":"018_com_11#92","kind":"text","speaker":"박건우·김채원","english":"","japanese":"「カンニング方法考える？」","korean":"“커닝할 방법부터 생각해 볼까?”","recordingScript":"","memo":"","voice":"","phaseId":"018_com_11-P1"},
 {"rowNumber":93,"id":"018_com_11#93","kind":"text","speaker":"이준형·정유나·서지아","english":"","japanese":"「……」","korean":"“…….”","recordingScript":"","memo":"","voice":"","phaseId":"018_com_11-P1"},
 {"rowNumber":94,"id":"018_com_11#94","kind":"text","speaker":"박건우","english":"","japanese":"「そうだな、なんかこう……イイ感じでネット使ったりとかして！」","korean":"“그래. 뭐, 인터넷을 슬쩍 써 본다든지!”","recordingScript":"","memo":"","voice":"","phaseId":"018_com_11-P1"},
 {"rowNumber":95,"id":"018_com_11#95","kind":"text","speaker":"김채원","english":"","japanese":"「それだ……！」<","korean":"“그거다……!”<","recordingScript":"","memo":"","voice":"","phaseId":"018_com_11-P1"},

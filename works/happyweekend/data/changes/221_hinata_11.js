@@ -155,5 +155,6 @@ window.PROJECT_H_CHANGES["221_hinata_11"]=[
 {"t":"2026-12-11T12:46:31.880Z","batch":"b20261211-214631","note":"한국어 번역","id":"221_hinata_11#153","rowNumber":153,"field":"korean","before":"","after":"“일어나.”"},
 {"t":"2026-12-11T12:46:31.880Z","batch":"b20261211-214631","note":"한국어 번역","id":"221_hinata_11#154","rowNumber":154,"field":"korean","before":"","after":"“네, 네……”"},
 {"t":"2026-12-11T12:46:31.880Z","batch":"b20261211-214631","note":"한국어 번역","id":"221_hinata_11#155","rowNumber":155,"field":"korean","before":"","after":"나는 일어나서 그녀가 아까 정리해 준 부엌 쪽으로 이끌었다."},
-{"t":"2026-12-11T12:46:31.880Z","batch":"b20261211-214631","note":"한국어 번역","id":"221_hinata_11#156","rowNumber":156,"field":"korean","before":"","after":"짧은 거리였지만 작은 손은 잡은 채였다."}
+{"t":"2026-12-11T12:46:31.880Z","batch":"b20261211-214631","note":"한국어 번역","id":"221_hinata_11#156","rowNumber":156,"field":"korean","before":"","after":"짧은 거리였지만 작은 손은 잡은 채였다."},
+{"t":"2026-12-11T14:54:11.845Z","batch":"b20261211-235411","note":"용어 통일: 자지/정액/자궁 입구","id":"221_hinata_11#140","rowNumber":140,"field":"korean","before":"잔뜩 성난 페니스가 그녀의 허리 부분에 가볍게 닿았다.","after":"잔뜩 성난 자지가 그녀의 허리 부분에 가볍게 닿았다."}
 ];
