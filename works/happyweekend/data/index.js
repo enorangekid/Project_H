@@ -16,7 +16,7 @@ window.PROJECT_H_INDEX=Object.assign({
   "sceneCount": 148,
   "voiceCheckedCount": 0,
   "recordingScriptCount": 0,
-  "builtAt": "2026-12-11T13:21:43.585Z",
+  "builtAt": "2026-12-11T13:22:29.521Z",
   "koreanCount": 6403
  },
  "speakers": [
@@ -615,7 +615,7 @@ window.PROJECT_H_INDEX=Object.assign({
   {"id":"320_koharu_08","type":"개별 루트","detail":"320_koharu_08","route":"소담","phases":[{"id":"320_koharu_08-P1","name":"전체","detail":"","count":153}],"count":153,"stats":{"korean":153,"voice":0,"script":0,"review":0},"idKeys":["320_koharu_08"],"changes":{"entries":153,"rows":153,"last":"2026-12-11T13:19:32.450Z"}},
   {"id":"321_koharu_09","type":"개별 루트","detail":"321_koharu_09","route":"소담","phases":[{"id":"321_koharu_09-P1","name":"전체","detail":"","count":221}],"count":221,"stats":{"korean":221,"voice":0,"script":0,"review":0},"idKeys":["321_koharu_09"],"changes":{"entries":221,"rows":221,"last":"2026-12-11T13:20:40.098Z"}},
   {"id":"322_koharu_10","type":"개별 루트","detail":"322_koharu_10","route":"소담","phases":[{"id":"322_koharu_10-P1","name":"전체","detail":"","count":143}],"count":143,"stats":{"korean":143,"voice":0,"script":0,"review":0},"idKeys":["322_koharu_10"],"changes":{"entries":143,"rows":143,"last":"2026-12-11T13:21:43.141Z"}},
-  {"id":"323_koharu_11","type":"개별 루트","detail":"323_koharu_11","route":"소담","phases":[{"id":"323_koharu_11-P1","name":"전체","detail":"","count":136}],"count":136,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["323_koharu_11"]},
+  {"id":"323_koharu_11","type":"개별 루트","detail":"323_koharu_11","route":"소담","phases":[{"id":"323_koharu_11-P1","name":"전체","detail":"","count":136}],"count":136,"stats":{"korean":136,"voice":0,"script":0,"review":0},"idKeys":["323_koharu_11"],"changes":{"entries":136,"rows":136,"last":"2026-12-11T13:22:29.060Z"}},
   {"id":"324_koharu_12","type":"개별 루트","detail":"324_koharu_12","route":"소담","phases":[{"id":"324_koharu_12-P1","name":"전체","detail":"","count":174}],"count":174,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["324_koharu_12"]},
   {"id":"325_koharu_ep","type":"개별 루트","detail":"325_koharu_ep","route":"소담","phases":[{"id":"325_koharu_ep-P1","name":"전체","detail":"","count":66}],"count":66,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["325_koharu_ep"]},
   {"id":"326_koharu_h01","type":"H씬","detail":"326_koharu_h01","route":"소담","phases":[{"id":"326_koharu_h01-P1","name":"전체","detail":"","count":328}],"count":328,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["326_koharu_h01"]},
