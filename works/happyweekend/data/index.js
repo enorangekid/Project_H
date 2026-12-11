@@ -16,7 +16,7 @@ window.PROJECT_H_INDEX=Object.assign({
   "sceneCount": 148,
   "voiceCheckedCount": 0,
   "recordingScriptCount": 0,
-  "builtAt": "2026-12-11T12:17:52.973Z",
+  "builtAt": "2026-12-11T12:19:39.681Z",
   "koreanCount": 6403
  },
  "speakers": [
@@ -564,7 +564,7 @@ window.PROJECT_H_INDEX=Object.assign({
   {"id":"122_yuki_h01","type":"H씬","detail":"122_yuki_h01","route":"유나","phases":[{"id":"122_yuki_h01-P1","name":"전체","detail":"","count":354}],"count":354,"stats":{"korean":354,"voice":0,"script":0,"review":0},"idKeys":["122_yuki_h01"],"changes":{"entries":354,"rows":354,"last":"2026-12-11T12:13:49.049Z"}},
   {"id":"123_yuki_h02","type":"H씬","detail":"123_yuki_h02","route":"유나","phases":[{"id":"123_yuki_h02-P1","name":"전체","detail":"","count":289}],"count":289,"stats":{"korean":289,"voice":0,"script":0,"review":0},"idKeys":["123_yuki_h02"],"changes":{"entries":289,"rows":289,"last":"2026-12-11T12:15:26.532Z"}},
   {"id":"124_yuki_h03","type":"H씬","detail":"124_yuki_h03","route":"유나","phases":[{"id":"124_yuki_h03-P1","name":"전체","detail":"","count":449}],"count":449,"stats":{"korean":449,"voice":0,"script":0,"review":0},"idKeys":["124_yuki_h03"],"changes":{"entries":449,"rows":449,"last":"2026-12-11T12:17:52.538Z"}},
-  {"id":"125_yuki_h04","type":"H씬","detail":"125_yuki_h04","route":"유나","phases":[{"id":"125_yuki_h04-P1","name":"전체","detail":"","count":296}],"count":296,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["125_yuki_h04"]},
+  {"id":"125_yuki_h04","type":"H씬","detail":"125_yuki_h04","route":"유나","phases":[{"id":"125_yuki_h04-P1","name":"전체","detail":"","count":296}],"count":296,"stats":{"korean":296,"voice":0,"script":0,"review":0},"idKeys":["125_yuki_h04"],"changes":{"entries":296,"rows":296,"last":"2026-12-11T12:19:39.145Z"}},
   {"id":"126_yuki_h05","type":"H씬","detail":"126_yuki_h05","route":"유나","phases":[{"id":"126_yuki_h05-P1","name":"전체","detail":"","count":278}],"count":278,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["126_yuki_h05"]},
   {"id":"127_yuki_h06","type":"H씬","detail":"127_yuki_h06","route":"유나","phases":[{"id":"127_yuki_h06-P1","name":"전체","detail":"","count":159}],"count":159,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["127_yuki_h06"]},
   {"id":"201_hinata_com_01","type":"개별 루트","detail":"201_hinata_com_01","route":"지아","phases":[{"id":"201_hinata_com_01-P1","name":"전체","detail":"","count":171}],"count":171,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["201_hinata_com_01"]},
