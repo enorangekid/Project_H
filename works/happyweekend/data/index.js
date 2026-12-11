@@ -16,7 +16,7 @@ window.PROJECT_H_INDEX=Object.assign({
   "sceneCount": 148,
   "voiceCheckedCount": 0,
   "recordingScriptCount": 0,
-  "builtAt": "2026-12-11T12:28:24.110Z",
+  "builtAt": "2026-12-11T12:29:38.024Z",
   "koreanCount": 6403
  },
  "speakers": [
@@ -573,7 +573,7 @@ window.PROJECT_H_INDEX=Object.assign({
   {"id":"204_hinata_com_04","type":"개별 루트","detail":"204_hinata_com_04","route":"지아","phases":[{"id":"204_hinata_com_04-P1","name":"전체","detail":"","count":145}],"count":145,"stats":{"korean":145,"voice":0,"script":0,"review":0},"idKeys":["204_hinata_com_04"],"changes":{"entries":145,"rows":145,"last":"2026-12-11T12:25:57.848Z"}},
   {"id":"205_hinata_com_05","type":"개별 루트","detail":"205_hinata_com_05","route":"지아","phases":[{"id":"205_hinata_com_05-P1","name":"전체","detail":"","count":183}],"count":183,"stats":{"korean":183,"voice":0,"script":0,"review":0},"idKeys":["205_hinata_com_05"],"changes":{"entries":183,"rows":183,"last":"2026-12-11T12:26:52.777Z"}},
   {"id":"206_hinata_com_06","type":"개별 루트","detail":"206_hinata_com_06","route":"지아","phases":[{"id":"206_hinata_com_06-P1","name":"전체","detail":"","count":349}],"count":349,"stats":{"korean":348,"voice":0,"script":0,"review":0},"idKeys":["206_hinata_com_06"],"changes":{"entries":348,"rows":348,"last":"2026-12-11T12:28:23.765Z"}},
-  {"id":"207_hinata_com_07","type":"개별 루트","detail":"207_hinata_com_07","route":"지아","phases":[{"id":"207_hinata_com_07-P1","name":"전체","detail":"","count":276}],"count":276,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["207_hinata_com_07"]},
+  {"id":"207_hinata_com_07","type":"개별 루트","detail":"207_hinata_com_07","route":"지아","phases":[{"id":"207_hinata_com_07-P1","name":"전체","detail":"","count":276}],"count":276,"stats":{"korean":276,"voice":0,"script":0,"review":0},"idKeys":["207_hinata_com_07"],"changes":{"entries":276,"rows":276,"last":"2026-12-11T12:29:37.640Z"}},
   {"id":"208_hinata_com_08","type":"개별 루트","detail":"208_hinata_com_08","route":"지아","phases":[{"id":"208_hinata_com_08-P1","name":"전체","detail":"","count":151}],"count":151,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["208_hinata_com_08"]},
   {"id":"209_hinata_com_09","type":"개별 루트","detail":"209_hinata_com_09","route":"지아","phases":[{"id":"209_hinata_com_09-P1","name":"전체","detail":"","count":201}],"count":201,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["209_hinata_com_09"]},
   {"id":"210_hinata_com_10","type":"개별 루트","detail":"210_hinata_com_10","route":"지아","phases":[{"id":"210_hinata_com_10-P1","name":"전체","detail":"","count":114}],"count":114,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["210_hinata_com_10"]},
