@@ -16,7 +16,7 @@ window.PROJECT_H_INDEX=Object.assign({
   "sceneCount": 148,
   "voiceCheckedCount": 0,
   "recordingScriptCount": 0,
-  "builtAt": "2026-12-11T14:16:06.376Z",
+  "builtAt": "2026-12-11T14:16:42.976Z",
   "koreanCount": 6403
  },
  "speakers": [
@@ -665,5 +665,5 @@ window.PROJECT_H_INDEX=Object.assign({
   {"id":"530_sub_college_01","type":"외전","detail":"530_sub_college_01","phases":[{"id":"530_sub_college_01-P1","name":"전체","detail":"","count":107}],"count":107,"stats":{"korean":107,"voice":0,"script":0,"review":0},"idKeys":["530_sub_college_01"],"changes":{"entries":107,"rows":107,"last":"2026-12-11T14:14:55.082Z"}},
   {"id":"531_sub_college_02","type":"외전","detail":"531_sub_college_02","phases":[{"id":"531_sub_college_02-P1","name":"전체","detail":"","count":90}],"count":90,"stats":{"korean":90,"voice":0,"script":0,"review":0},"idKeys":["531_sub_college_02"],"changes":{"entries":90,"rows":90,"last":"2026-12-11T14:15:27.581Z"}},
   {"id":"532_sub_college_03","type":"외전","detail":"532_sub_college_03","phases":[{"id":"532_sub_college_03-P1","name":"전체","detail":"","count":107}],"count":107,"stats":{"korean":107,"voice":0,"script":0,"review":0},"idKeys":["532_sub_college_03"],"changes":{"entries":107,"rows":107,"last":"2026-12-11T14:16:05.866Z"}},
-  {"id":"534_sub_college_05","type":"외전","detail":"534_sub_college_05","phases":[{"id":"534_sub_college_05-P1","name":"전체","detail":"","count":109}],"count":109,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["534_sub_college_05"]}
+  {"id":"534_sub_college_05","type":"외전","detail":"534_sub_college_05","phases":[{"id":"534_sub_college_05-P1","name":"전체","detail":"","count":109}],"count":109,"stats":{"korean":109,"voice":0,"script":0,"review":0},"idKeys":["534_sub_college_05"],"changes":{"entries":109,"rows":109,"last":"2026-12-11T14:16:42.461Z"}}
 ]});
