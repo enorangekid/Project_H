@@ -16,7 +16,7 @@ window.PROJECT_H_INDEX=Object.assign({
   "sceneCount": 148,
   "voiceCheckedCount": 0,
   "recordingScriptCount": 0,
-  "builtAt": "2026-12-11T14:16:42.976Z",
+  "builtAt": "2026-12-11T14:20:45.005Z",
   "koreanCount": 6403
  },
  "speakers": [
@@ -518,10 +518,10 @@ window.PROJECT_H_INDEX=Object.assign({
   }
  ]
 },{scenes:[
-  {"id":"001_prologue_01","type":"본편","detail":"001_prologue_01","phases":[{"id":"001_prologue_01-P1","name":"전체","detail":"","count":415}],"count":415,"stats":{"korean":413,"voice":0,"script":0,"review":0},"idKeys":["001_prologue_01"]},
-  {"id":"002_prologue_02","type":"본편","detail":"002_prologue_02","phases":[{"id":"002_prologue_02-P1","name":"전체","detail":"","count":518}],"count":518,"stats":{"korean":517,"voice":0,"script":0,"review":0},"idKeys":["002_prologue_02"]},
-  {"id":"004_prologue_04","type":"본편","detail":"004_prologue_04","phases":[{"id":"004_prologue_04-P1","name":"전체","detail":"","count":534}],"count":534,"stats":{"korean":534,"voice":0,"script":0,"review":0},"idKeys":["004_prologue_04"]},
-  {"id":"006_prologue_06","type":"본편","detail":"006_prologue_06","phases":[{"id":"006_prologue_06-P1","name":"전체","detail":"","count":376}],"count":376,"stats":{"korean":376,"voice":0,"script":0,"review":0},"idKeys":["006_prologue_06"]},
+  {"id":"001_prologue_01","type":"본편","detail":"001_prologue_01","phases":[{"id":"001_prologue_01-P1","name":"전체","detail":"","count":415}],"count":415,"stats":{"korean":413,"voice":0,"script":0,"review":0},"idKeys":["001_prologue_01"],"changes":{"entries":286,"rows":286,"last":"2026-12-11T14:20:42.607Z"}},
+  {"id":"002_prologue_02","type":"본편","detail":"002_prologue_02","phases":[{"id":"002_prologue_02-P1","name":"전체","detail":"","count":518}],"count":518,"stats":{"korean":517,"voice":0,"script":0,"review":0},"idKeys":["002_prologue_02"],"changes":{"entries":336,"rows":336,"last":"2026-12-11T14:20:43.287Z"}},
+  {"id":"004_prologue_04","type":"본편","detail":"004_prologue_04","phases":[{"id":"004_prologue_04-P1","name":"전체","detail":"","count":534}],"count":534,"stats":{"korean":534,"voice":0,"script":0,"review":0},"idKeys":["004_prologue_04"],"changes":{"entries":394,"rows":394,"last":"2026-12-11T14:20:43.899Z"}},
+  {"id":"006_prologue_06","type":"본편","detail":"006_prologue_06","phases":[{"id":"006_prologue_06-P1","name":"전체","detail":"","count":376}],"count":376,"stats":{"korean":376,"voice":0,"script":0,"review":0},"idKeys":["006_prologue_06"],"changes":{"entries":235,"rows":235,"last":"2026-12-11T14:20:44.503Z"}},
   {"id":"007_prologue_07","type":"본편","detail":"007_prologue_07","phases":[{"id":"007_prologue_07-P1","name":"전체","detail":"","count":506}],"count":506,"stats":{"korean":505,"voice":0,"script":0,"review":0},"idKeys":["007_prologue_07"]},
   {"id":"008_com_01","type":"본편","detail":"008_com_01","phases":[{"id":"008_com_01-P1","name":"전체","detail":"","count":363}],"count":363,"stats":{"korean":363,"voice":0,"script":0,"review":0},"idKeys":["008_com_01"]},
   {"id":"009_com_02","type":"본편","detail":"009_com_02","phases":[{"id":"009_com_02-P1","name":"전체","detail":"","count":274}],"count":274,"stats":{"korean":274,"voice":0,"script":0,"review":0},"idKeys":["009_com_02"]},
