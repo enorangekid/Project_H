@@ -16,7 +16,7 @@ window.PROJECT_H_INDEX=Object.assign({
   "sceneCount": 148,
   "voiceCheckedCount": 0,
   "recordingScriptCount": 0,
-  "builtAt": "2026-12-11T11:53:08.563Z",
+  "builtAt": "2026-12-11T11:53:56.926Z",
   "koreanCount": 6403
  },
  "speakers": [
@@ -546,7 +546,7 @@ window.PROJECT_H_INDEX=Object.assign({
   {"id":"104_yuki_com_04","type":"개별 루트","detail":"104_yuki_com_04","route":"유나","phases":[{"id":"104_yuki_com_04-P1","name":"전체","detail":"","count":199}],"count":199,"stats":{"korean":198,"voice":0,"script":0,"review":0},"idKeys":["104_yuki_com_04"],"changes":{"entries":198,"rows":198,"last":"2026-12-11T11:51:19.782Z"}},
   {"id":"105_yuki_com_05","type":"개별 루트","detail":"105_yuki_com_05","route":"유나","phases":[{"id":"105_yuki_com_05-P1","name":"전체","detail":"","count":209}],"count":209,"stats":{"korean":208,"voice":0,"script":0,"review":0},"idKeys":["105_yuki_com_05"],"changes":{"entries":208,"rows":208,"last":"2026-12-11T11:52:13.386Z"}},
   {"id":"106_yuki_com_06","type":"개별 루트","detail":"106_yuki_com_06","route":"유나","phases":[{"id":"106_yuki_com_06-P1","name":"전체","detail":"","count":198}],"count":198,"stats":{"korean":198,"voice":0,"script":0,"review":0},"idKeys":["106_yuki_com_06"],"changes":{"entries":198,"rows":198,"last":"2026-12-11T11:53:08.258Z"}},
-  {"id":"107_yuki_com_07","type":"개별 루트","detail":"107_yuki_com_07","route":"유나","phases":[{"id":"107_yuki_com_07-P1","name":"전체","detail":"","count":174}],"count":174,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["107_yuki_com_07"]},
+  {"id":"107_yuki_com_07","type":"개별 루트","detail":"107_yuki_com_07","route":"유나","phases":[{"id":"107_yuki_com_07-P1","name":"전체","detail":"","count":174}],"count":174,"stats":{"korean":174,"voice":0,"script":0,"review":0},"idKeys":["107_yuki_com_07"],"changes":{"entries":174,"rows":174,"last":"2026-12-11T11:53:56.617Z"}},
   {"id":"108_yuki_com_08","type":"개별 루트","detail":"108_yuki_com_08","route":"유나","phases":[{"id":"108_yuki_com_08-P1","name":"전체","detail":"","count":194}],"count":194,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["108_yuki_com_08"]},
   {"id":"109_yuki_com_09","type":"개별 루트","detail":"109_yuki_com_09","route":"유나","phases":[{"id":"109_yuki_com_09-P1","name":"전체","detail":"","count":144}],"count":144,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["109_yuki_com_09"]},
   {"id":"110_yuki_01","type":"개별 루트","detail":"110_yuki_01","route":"유나","phases":[{"id":"110_yuki_01-P1","name":"전체","detail":"","count":422}],"count":422,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["110_yuki_01"]},
