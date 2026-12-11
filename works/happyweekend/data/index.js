@@ -16,7 +16,7 @@ window.PROJECT_H_INDEX=Object.assign({
   "sceneCount": 148,
   "voiceCheckedCount": 0,
   "recordingScriptCount": 0,
-  "builtAt": "2026-12-11T13:51:22.314Z",
+  "builtAt": "2026-12-11T13:52:09.350Z",
   "koreanCount": 6403
  },
  "speakers": [
@@ -639,7 +639,7 @@ window.PROJECT_H_INDEX=Object.assign({
   {"id":"413_akina_05","type":"개별 루트","detail":"413_akina_05","route":"서진","phases":[{"id":"413_akina_05-P1","name":"전체","detail":"","count":165}],"count":165,"stats":{"korean":160,"voice":0,"script":0,"review":0},"idKeys":["413_akina_05"],"changes":{"entries":160,"rows":160,"last":"2026-12-11T13:49:09.718Z"}},
   {"id":"414_akina_06","type":"개별 루트","detail":"414_akina_06","route":"서진","phases":[{"id":"414_akina_06-P1","name":"전체","detail":"","count":283}],"count":283,"stats":{"korean":281,"voice":0,"script":0,"review":0},"idKeys":["414_akina_06"],"changes":{"entries":281,"rows":281,"last":"2026-12-11T13:50:32.224Z"}},
   {"id":"415_akina_07","type":"개별 루트","detail":"415_akina_07","route":"서진","phases":[{"id":"415_akina_07-P1","name":"전체","detail":"","count":139}],"count":139,"stats":{"korean":138,"voice":0,"script":0,"review":0},"idKeys":["415_akina_07"],"changes":{"entries":138,"rows":138,"last":"2026-12-11T13:51:21.838Z"}},
-  {"id":"416_akina_08","type":"개별 루트","detail":"416_akina_08","route":"서진","phases":[{"id":"416_akina_08-P1","name":"전체","detail":"","count":147}],"count":147,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["416_akina_08"]},
+  {"id":"416_akina_08","type":"개별 루트","detail":"416_akina_08","route":"서진","phases":[{"id":"416_akina_08-P1","name":"전체","detail":"","count":147}],"count":147,"stats":{"korean":144,"voice":0,"script":0,"review":0},"idKeys":["416_akina_08"],"changes":{"entries":144,"rows":144,"last":"2026-12-11T13:52:08.850Z"}},
   {"id":"417_akina_09","type":"개별 루트","detail":"417_akina_09","route":"서진","phases":[{"id":"417_akina_09-P1","name":"전체","detail":"","count":151}],"count":151,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["417_akina_09"]},
   {"id":"418_akina_10","type":"개별 루트","detail":"418_akina_10","route":"서진","phases":[{"id":"418_akina_10-P1","name":"전체","detail":"","count":222}],"count":222,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["418_akina_10"]},
   {"id":"419_akina_11","type":"개별 루트","detail":"419_akina_11","route":"서진","phases":[{"id":"419_akina_11-P1","name":"전체","detail":"","count":134}],"count":134,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["419_akina_11"]},
