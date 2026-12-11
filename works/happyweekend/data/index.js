@@ -16,7 +16,7 @@ window.PROJECT_H_INDEX=Object.assign({
   "sceneCount": 148,
   "voiceCheckedCount": 0,
   "recordingScriptCount": 0,
-  "builtAt": "2026-12-11T14:08:16.071Z",
+  "builtAt": "2026-12-11T14:09:13.484Z",
   "koreanCount": 6403
  },
  "speakers": [
@@ -654,7 +654,7 @@ window.PROJECT_H_INDEX=Object.assign({
   {"id":"428_akina_h03","type":"H씬","detail":"428_akina_h03","route":"서진","phases":[{"id":"428_akina_h03-P1","name":"전체","detail":"","count":170}],"count":170,"stats":{"korean":170,"voice":0,"script":0,"review":0},"idKeys":["428_akina_h03"],"changes":{"entries":170,"rows":170,"last":"2026-12-11T14:05:21.591Z"}},
   {"id":"429_akina_h04","type":"H씬","detail":"429_akina_h04","route":"서진","phases":[{"id":"429_akina_h04-P1","name":"전체","detail":"","count":290}],"count":290,"stats":{"korean":137,"voice":0,"script":0,"review":0},"idKeys":["429_akina_h04"],"changes":{"entries":137,"rows":137,"last":"2026-12-11T14:06:24.863Z"}},
   {"id":"430_akina_h05","type":"H씬","detail":"430_akina_h05","route":"서진","phases":[{"id":"430_akina_h05-P1","name":"전체","detail":"","count":320}],"count":320,"stats":{"korean":320,"voice":0,"script":0,"review":0},"idKeys":["430_akina_h05"],"changes":{"entries":320,"rows":320,"last":"2026-12-11T14:08:15.522Z"}},
-  {"id":"431_akina_h06","type":"H씬","detail":"431_akina_h06","route":"서진","phases":[{"id":"431_akina_h06-P1","name":"전체","detail":"","count":132}],"count":132,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["431_akina_h06"]},
+  {"id":"431_akina_h06","type":"H씬","detail":"431_akina_h06","route":"서진","phases":[{"id":"431_akina_h06-P1","name":"전체","detail":"","count":132}],"count":132,"stats":{"korean":132,"voice":0,"script":0,"review":0},"idKeys":["431_akina_h06"],"changes":{"entries":132,"rows":132,"last":"2026-12-11T14:09:12.995Z"}},
   {"id":"510_sub_work_01","type":"외전","detail":"510_sub_work_01","phases":[{"id":"510_sub_work_01-P1","name":"전체","detail":"","count":104}],"count":104,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["510_sub_work_01"]},
   {"id":"511_sub_work_02","type":"외전","detail":"511_sub_work_02","phases":[{"id":"511_sub_work_02-P1","name":"전체","detail":"","count":97}],"count":97,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["511_sub_work_02"]},
   {"id":"512_sub_work_03","type":"외전","detail":"512_sub_work_03","phases":[{"id":"512_sub_work_03-P1","name":"전체","detail":"","count":116}],"count":116,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["512_sub_work_03"]},
