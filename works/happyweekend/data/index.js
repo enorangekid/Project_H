@@ -16,7 +16,7 @@ window.PROJECT_H_INDEX=Object.assign({
   "sceneCount": 148,
   "voiceCheckedCount": 0,
   "recordingScriptCount": 0,
-  "builtAt": "2026-12-11T14:11:22.566Z",
+  "builtAt": "2026-12-11T14:12:07.836Z",
   "koreanCount": 6403
  },
  "speakers": [
@@ -658,7 +658,7 @@ window.PROJECT_H_INDEX=Object.assign({
   {"id":"510_sub_work_01","type":"외전","detail":"510_sub_work_01","phases":[{"id":"510_sub_work_01-P1","name":"전체","detail":"","count":104}],"count":104,"stats":{"korean":104,"voice":0,"script":0,"review":0},"idKeys":["510_sub_work_01"],"changes":{"entries":104,"rows":104,"last":"2026-12-11T14:10:01.974Z"}},
   {"id":"511_sub_work_02","type":"외전","detail":"511_sub_work_02","phases":[{"id":"511_sub_work_02-P1","name":"전체","detail":"","count":97}],"count":97,"stats":{"korean":97,"voice":0,"script":0,"review":0},"idKeys":["511_sub_work_02"],"changes":{"entries":97,"rows":97,"last":"2026-12-11T14:10:41.297Z"}},
   {"id":"512_sub_work_03","type":"외전","detail":"512_sub_work_03","phases":[{"id":"512_sub_work_03-P1","name":"전체","detail":"","count":116}],"count":116,"stats":{"korean":116,"voice":0,"script":0,"review":0},"idKeys":["512_sub_work_03"],"changes":{"entries":116,"rows":116,"last":"2026-12-11T14:11:22.072Z"}},
-  {"id":"520_sub_town_01","type":"외전","detail":"520_sub_town_01","phases":[{"id":"520_sub_town_01-P1","name":"전체","detail":"","count":131}],"count":131,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["520_sub_town_01"]},
+  {"id":"520_sub_town_01","type":"외전","detail":"520_sub_town_01","phases":[{"id":"520_sub_town_01-P1","name":"전체","detail":"","count":131}],"count":131,"stats":{"korean":131,"voice":0,"script":0,"review":0},"idKeys":["520_sub_town_01"],"changes":{"entries":131,"rows":131,"last":"2026-12-11T14:12:07.315Z"}},
   {"id":"521_sub_town_02","type":"외전","detail":"521_sub_town_02","phases":[{"id":"521_sub_town_02-P1","name":"전체","detail":"","count":133}],"count":133,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["521_sub_town_02"]},
   {"id":"523_sub_town_04","type":"외전","detail":"523_sub_town_04","phases":[{"id":"523_sub_town_04-P1","name":"전체","detail":"","count":105}],"count":105,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["523_sub_town_04"]},
   {"id":"525_sub_town_06","type":"외전","detail":"525_sub_town_06","phases":[{"id":"525_sub_town_06-P1","name":"전체","detail":"","count":120}],"count":120,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["525_sub_town_06"]},
