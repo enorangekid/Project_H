@@ -16,7 +16,7 @@ window.PROJECT_H_INDEX=Object.assign({
   "sceneCount": 148,
   "voiceCheckedCount": 0,
   "recordingScriptCount": 0,
-  "builtAt": "2026-12-11T11:48:28.425Z",
+  "builtAt": "2026-12-11T11:49:31.863Z",
   "koreanCount": 6403
  },
  "speakers": [
@@ -541,7 +541,7 @@ window.PROJECT_H_INDEX=Object.assign({
   {"id":"023_com_16","type":"본편","detail":"023_com_16","phases":[{"id":"023_com_16-P1","name":"전체","detail":"","count":35}],"count":35,"stats":{"korean":35,"voice":0,"script":0,"review":0},"idKeys":["023_com_16"]},
   {"id":"024_com_17","type":"본편","detail":"024_com_17","phases":[{"id":"024_com_17-P1","name":"전체","detail":"","count":133}],"count":133,"stats":{"korean":133,"voice":0,"script":0,"review":0},"idKeys":["024_com_17"]},
   {"id":"101_yuki_com_01","type":"개별 루트","detail":"101_yuki_com_01","route":"유나","phases":[{"id":"101_yuki_com_01-P1","name":"전체","detail":"","count":201}],"count":201,"stats":{"korean":198,"voice":0,"script":0,"review":0},"idKeys":["101_yuki_com_01"],"changes":{"entries":198,"rows":198,"last":"2026-12-11T11:48:28.114Z"}},
-  {"id":"102_yuki_com_02","type":"개별 루트","detail":"102_yuki_com_02","route":"유나","phases":[{"id":"102_yuki_com_02-P1","name":"전체","detail":"","count":161}],"count":161,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["102_yuki_com_02"]},
+  {"id":"102_yuki_com_02","type":"개별 루트","detail":"102_yuki_com_02","route":"유나","phases":[{"id":"102_yuki_com_02-P1","name":"전체","detail":"","count":161}],"count":161,"stats":{"korean":159,"voice":0,"script":0,"review":0},"idKeys":["102_yuki_com_02"],"changes":{"entries":159,"rows":159,"last":"2026-12-11T11:49:31.566Z"}},
   {"id":"103_yuki_com_03","type":"개별 루트","detail":"103_yuki_com_03","route":"유나","phases":[{"id":"103_yuki_com_03-P1","name":"전체","detail":"","count":187}],"count":187,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["103_yuki_com_03"]},
   {"id":"104_yuki_com_04","type":"개별 루트","detail":"104_yuki_com_04","route":"유나","phases":[{"id":"104_yuki_com_04-P1","name":"전체","detail":"","count":199}],"count":199,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["104_yuki_com_04"]},
   {"id":"105_yuki_com_05","type":"개별 루트","detail":"105_yuki_com_05","route":"유나","phases":[{"id":"105_yuki_com_05-P1","name":"전체","detail":"","count":209}],"count":209,"stats":{"korean":0,"voice":0,"script":0,"review":0},"idKeys":["105_yuki_com_05"]},
